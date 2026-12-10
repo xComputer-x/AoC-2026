@@ -1,6 +1,3 @@
-/**
- * https://adventofcode.com/2026/day/1
- */
 #include <algorithm>
 #include <array>
 #include <cstdint>
